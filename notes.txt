@@ -1,1 +1,2 @@
 Unable to initialize device PRN
+Login form: user can enter a name and password.
